@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#f7edd9" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="@@ALT@@" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect fill='%23208983' x='3' y='26' width='39' height='17' rx='8'/%3E%3Crect fill='%23ef6c4a' x='6' y='15' width='39' height='16' rx='8'/%3E%3Crect fill='%23ffbc34' x='9' y='5' width='30' height='15' rx='8'/%3E%3C/svg%3E">
+<title>@@TITLE@@ · @@SUBTITLE@@</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<svg class="library" aria-hidden="true" width="0" height="0">
+<defs>
+ <symbol viewBox="0 0 24 24" id="i-play"><path d="M6.7 4.7a1.38 1.38 0 0 1 2.12-1.14l11.17 7.03a1.71 1.71 0 0 1 0 2.82L8.82 20.44a1.38 1.38 0 0 1-2.12-1.14z" fill="currentColor" stroke="none"/></symbol>
+ <symbol viewBox="0 0 24 24" id="i-pause"><path d="M8 5v14M16 5v14" stroke-width="4.35"/></symbol>
+ <symbol viewBox="0 0 24 24" id="i-back"><path d="m15 5-7 7 7 7"/></symbol>
+ <symbol viewBox="0 0 24 24" id="i-next"><path d="m9 5 7 7-7 7"/></symbol>
+ <symbol viewBox="0 0 24 24" id="i-reset"><path d="M3.3 11.1A8.55 8.55 0 1 1 5.2 17M3.4 5v6.3h6.2"/></symbol>
+ <symbol viewBox="0 0 24 24" id="i-reverse"><path d="M2.7 11.8a9.3 9.3 0 1 1 2.6 6.45M2.7 6.5v5.3H8"/><path d="M15.9 8.53v7.12a.6.6 0 0 1-1 .51L9.29 12.5a.58.58 0 0 1 0-.92l5.61-3.56a.6.6 0 0 1 1 .51z" stroke="none" fill="currentColor"/></symbol>
+ <symbol viewBox="0 0 24 24" id="i-volume"><path d="M3 9h4l5-4v14l-5-4H3zM16 9a4.2 4.2 0 0 1 0 6M19 6c3.6 3.4 3.6 8.6 0 12"/></symbol>
+ <symbol viewBox="0 0 24 24" id="i-quiet"><path d="M3 9h4l5-4v14l-5-4H3zm13.2 1 4.5 4.5m-4.5 0 4.5-4.5"/></symbol>
+ <symbol viewBox="0 0 24 24" id="i-full"><path d="M3.6 9V5.4q0-1.8 1.8-1.8H9m6 0h3.6q1.8 0 1.8 1.8V9M3.6 15v3.6q0 1.8 1.8 1.8H9m6 0h3.6q1.8 0 1.8-1.8V15"/></symbol>
+ <symbol viewBox="0 0 24 24" id="i-exit"><path d="M9 3.6V9H3.6m16.8 0H15V3.6M9 20.4V15H3.6m16.8 0H15v5.4"/></symbol>
+ <symbol viewBox="0 0 24 24" id="i-detail"><circle cx="10" cy="10.2" r="6.97"/><path d="m15.6 15.6 5.8 5.8" stroke-width="3.2"/><path d="M7.4 10.2h5.2m-2.6-2.6v5.2"/></symbol>
+ <symbol viewBox="0 0 24 24" id="i-sun"><circle cx="12" cy="12" r="4.95" fill="currentColor" stroke-width="1"/><path d="M12 1.5v2.1M12 20.4v2.1M1.5 12h2.1M20.4 12h2.1M4.6 4.6 6 6m12 12 1.4 1.4M4.6 19.4 6 18m12-12 1.4-1.4"/></symbol>
+ <symbol viewBox="0 0 24 24" id="i-sunset"><path d="M5.3 15.2a6.7 6.7 0 1 1 13.4 0ZM2.7 15.2h18.6m-15 4.3h11.4M12 4.99V2.6M5.66 7.43 4.1 5.84m14.35 1.59 1.5-1.59"/></symbol>
+ <symbol viewBox="0 0 24 24" id="i-moon"><path d="M12 3.4A8.8 8.8 0 1 0 21 15 8.7 8.7 0 0 1 12 3.4Z" fill="currentColor" stroke-width="1.3"/><path d="m18 2 .84 3.16L22 6l-3.16.84L18 10l-.84-3.16L14 6l3.16-.84z" fill="currentColor" stroke="none"/></symbol>
+ <symbol viewBox="0 0 24 24" id="i-info"><path d="M7.3 8.2c.5-6 10.1-5.7 9.7.3-.1 2.8-5 3-5 6.4" stroke-width="2.65"/><path d="M12 20h.1" stroke-width="3.6"/></symbol>
+ <symbol viewBox="0 0 24 24" id="i-close"><path d="m5.5 5.5 13 13m0-13-13 13" stroke-width="2.8"/></symbol>
+ <symbol viewBox="0 0 24 24" id="i-hand"><path d="M7.9 12.42 5.7 4.85a1.55 1.55 0 0 1 3.02-.8l1.7 6.15L9.63 2.9a1.65 1.65 0 0 1 3.29-.28l.67 7.23.85-6.06a1.56 1.56 0 0 1 3.09.43l-.77 6.35 1.76-4.19a1.5 1.5 0 0 1 2.8 1.12l-2.1 8.12c-1.85 7.88-9.5 8.2-13.04 3.13L2 12.74c-1.15-1.9 1.07-3.65 2.52-2.62l3.92 3.34Z" stroke-width="1.67" fill="currentColor" fill-opacity=".17"/><path d="M8.32 13.31c1.15.9 1.99 1.7 2.34 3.31" stroke-width="1.4"/></symbol>
+ <symbol viewBox="0 0 24 24" id="i-pan"><path d="M2.1 12h19.8M6.8 7.3 2.1 12l4.7 4.7M17.2 7.3l4.7 4.7-4.7 4.7"/></symbol>
+ <symbol viewBox="0 0 24 24" id="i-undo"><path d="M4 9h10.5c7.79 0 7.79 10.25 0 10.25h-3M8.9 4 4 9l4.9 5"/></symbol>
+</defs>
+</svg>
+<main id="house" data-mode="watch" data-time="0">
+ <header>
+   <div class="brand">
+     <svg class="mark" viewBox="0 0 76 66" aria-hidden="true">
+       <defs>
+        <linearGradient id="rose" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff9a7d"/><stop offset=".44" stop-color="#f36952"/><stop offset="1" stop-color="#c63e30"/></linearGradient>
+        <linearGradient id="emerald" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6fdac2"/><stop offset=".55" stop-color="#36a997"/><stop offset="1" stop-color="#15776e"/></linearGradient>
+        <linearGradient id="saffron" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe392"/><stop offset=".4" stop-color="#ffbe3d"/><stop offset="1" stop-color="#db721e"/></linearGradient>
+       </defs>
+       <ellipse cx="35" cy="58" rx="27" ry="4" fill="#763616" opacity=".14"/>
+       <rect x="7" y="39" width="55" height="20" rx="10" transform="rotate(4 34 48)" fill="url(#emerald)"/>
+       <rect x="5" y="24" width="54" height="20" rx="10" transform="rotate(-5 31 35)" fill="url(#rose)"/>
+       <rect x="12" y="10" width="39" height="19" rx="9" transform="rotate(6 33 19)" fill="url(#saffron)"/>
+       <path d="M18 17Q19 13 26 14L31 14.5M11 34Q12 30 18 30L21 30 M13 48Q14 45 17 45" stroke="#fff6ce" stroke-width="2.9" opacity=".68" stroke-linecap="round" fill="none"/>
+       <path d="m52.9 7.1 1.45 5c.55 1.7 2.36 2.6 4.04 2.91l5.7.91c2.25.4 2.15 2.08.68 3.39L60.03 23q-1.66 1.77-1.41 3.74l.53 5.75c.26 2.14-1.27 2.88-2.93 1.7l-4.33-3.46q-2.08-1.24-4.02-.44l-5.69 2.05c-1.79.57-3.3-.72-2.24-2.63l2.28-5.01q.59-2.22-.61-3.99l-3.33-4.7c-1.23-1.89-.57-3.15 1.88-2.81l5.5.74q1.54-.02 2.82-1.96l2.5-4.91q1.17-2.27 1.92.03z" fill="url(#saffron)" stroke="#fff0c9" stroke-width="1.8" transform="rotate(11 51 21)"/>
+       <circle cx="67" cy="8" r="3.1" fill="#e76145"/>
+     </svg>
+     <div><h1>@@TITLE@@</h1><p>@@SUBTITLE@@</p></div>
+   </div>
+   <nav id="looks" aria-label="场景时刻"></nav>
+   <div id="utilities">
+     <button class="iconbtn" id="audio" aria-label="关闭声音" title="关闭声音"><svg><use href="#i-volume"/></svg></button>
+     <button class="iconbtn" id="help" aria-label="玩法" title="玩法与快捷键"><svg><use href="#i-info"/></svg></button>
+     <button class="iconbtn" id="full" aria-label="全屏" title="全屏"><svg><use href="#i-full"/></svg></button>
+   </div>
+ </header>
+ <section class="frame" aria-label="黏土小剧场">
+   <figure id="stage" tabindex="0" role="button" aria-label="@@ALT@@">
+    <img id="poster" src="data:image/webp;base64,@@COVER@@" draggable="false" alt="@@ALT@@" />
+    <canvas id="picture" width="1600" height="900" hidden aria-hidden="true"></canvas>
+    <div class="hint" id="guide" hidden aria-hidden="true"></div>
+    <div class="angle" id="angle" hidden></div>
+    <div class="float" id="message" role="status" hidden></div>
+   </figure>
+   <button id="centre" class="float" hidden><svg><use href="#i-reset"/></svg>回正</button>
+   <button id="exit" class="float" hidden><svg><use href="#i-close"/></svg>退出</button>
+   <div id="caption" hidden><strong></strong><span></span></div>
+ </section>
+ <div class="dock" id="watch">
+   <div class="row controls">
+    <button id="play" class="clay red main"><svg><use href="#i-play"/></svg><span>播放定格</span></button>
+    <button id="rewind" class="iconbtn" title="倒放" aria-label="倒放"><svg><use href="#i-reverse"/></svg></button>
+   </div>
+   <div class="seeker">
+     <div class="timeline"><div class="ruler"></div><input id="scrub" type="range" min="0" max="263" value="0" step="1" aria-label="影片进度" /></div>
+     <div class="readout"><span id="phase">准备放映</span><span id="position"></span></div>
+   </div>
+   <div class="row extras">
+     <button class="flat" id="inspect" title="看微缩特写"><svg><use href="#i-detail"/></svg><span>看特写</span></button>
+     <button class="clay sea main" id="start"><svg><use href="#i-hand"/></svg>亲手捏</button>
+   </div>
+ </div>
+ <div class="dock" id="make" hidden>
+   <button id="undo" class="flat"><svg><use href="#i-undo"/></svg>退一步</button>
+   <div class="instruction">
+     <div class="coach"><strong id="number"></strong><span id="task" aria-live="polite"></span></div>
+     <div id="steps" role="group" aria-label="塑形步骤"></div>
+   </div>
+   <button id="doit" class="clay red"><svg><use href="#i-play"/></svg><span>试一试</span></button>
+ </div>
+ <div class="dock" id="detail" hidden>
+    <button id="prev" class="iconbtn" title="上一张" aria-label="上一张特写"><svg><use href="#i-back"/></svg></button>
+    <div id="samples" role="group" aria-label="特写列表"></div>
+    <button id="next" class="iconbtn" title="下一张" aria-label="下一张特写"><svg><use href="#i-next"/></svg></button>
+ </div>
+ <div class="aside" id="tip" aria-live="polite"></div>
+ <span id="spoken" role="status" class="sr"></span>
+</main>
+<dialog id="manual" aria-labelledby="how">
+ <button id="shut" class="iconbtn" aria-label="关闭"><svg><use href="#i-close"/></svg></button>
+ <h2 id="how">怎么玩这团泥</h2><div id="rules"></div>
+ <button class="clay sea" id="ok">知道了</button>
+</dialog>
+<noscript>请启用浏览器的 JavaScript 来播放这座黏土剧场。</noscript>
+@@MEDIA@@
+<script type="application/json" id="book">@@CONFIG@@</script>
+<script type="application/octet-stream" id="sounds">@@AUDIO@@</script>
+<script>@@SCRIPT@@</script>
+</body></html>
+<!--
+MIT License
+
+Copyright (c) 2026 IdlePixelLab and Handmade Motion contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->

@@ -1,0 +1,5 @@
+interface:
+  display_name: "小小毡剧场 · Felt Stop Motion"
+  short_description: "让散毛随落针压实，再用耳尖回弹、目光和小动作演活羊毛毡玩偶"
+  brand_color: "#167466"
+  default_prompt: "用 $felt-stopmotion 为我的主题制作羊毛毡定格短片，拍清最重要的一针，让玩偶醒来后回应一件小事。"

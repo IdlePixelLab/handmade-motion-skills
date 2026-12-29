@@ -1,0 +1,5 @@
+interface:
+  display_name: "指尖黏土 · Clay Theatre"
+  short_description: "用跟着泥面拉长的指纹和撤力后留下的厚边，拍一部手捏黏土定格动画"
+  brand_color: "#C45138"
+  default_prompt: "用 $clay-theatre 把我的主题捏成黏土定格场景，跟住同一道指纹，拍清施力、变形和松手后的痕迹。"

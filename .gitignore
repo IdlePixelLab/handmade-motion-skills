@@ -1,0 +1,28 @@
+# Project-local installs and render output
+.agents/
+out/
+dist/
+build/
+media/
+*.blend*
+*.wav
+*.zip
+# Local environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.pytest_cache/
+node_modules/
+.DS_Store
+Thumbs.db
+# Local settings
+.env
+.env.*
+*.local
+*.pem
+*.key
+*.log
+private/
+
+!docs/handmade-motion-demos.zip
